@@ -1,0 +1,35 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Secrets — never commit real channel PSKs, private keys, or exact home coordinates
+.env
+.env.*
+*.pem
+secrets/
+private/
+
+# Node / build (if added later)
+node_modules/
+dist/
+build/
+.cache/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Logs & temp
+*.log
+tmp/
+temp/
+*.tmp
