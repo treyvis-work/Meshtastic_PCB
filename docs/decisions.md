@@ -1,6 +1,6 @@
 # Decision Log — Meshtastic_PCB
 
-We record important choices here so future-us (and anyone joining) understands *why*.
+We record important choices here so future contributors understand *why*.
 
 ## 2026-07-21 / 2026-07-22 — Project Kickoff
 
@@ -11,11 +11,11 @@ We record important choices here so future-us (and anyone joining) understands *
 - **Frequency / Region:** 915 MHz US only (FCC Part 15)
 - **Initial LoRa preset:** LongFast (common in Florida meshes; re-evaluate if mesh densifies)
 - **Default device role:** CLIENT
-- **Wooded-lot strategy:** Elevate + off-property/clearing relays + real 5–8 dBi antennas + solar
-- **Initial budget:** ~$500 for Phase 1 (multiple nodes, antennas, enclosures, first solar setup)
-- **Docs home:** This repo + Notion living page
+- **Terrain strategy:** Elevate nodes, prefer clearings/higher ground for relays, use real 5–8 dBi antennas, solar for fixed relays (addresses typical Bay County wooded + coastal conditions)
+- **Initial budget target:** ~$500 for Phase 1 (multiple nodes, antennas, enclosures, first solar setup)
+- **Docs home:** This repo + private Notion living page
 - **License:** MIT
-- **Main working base:** Grok Project (this conversation) for planning & teaching; GitHub for polished public artifacts
+- **Privacy stance:** Public docs stay general. Personal property details, exact coordinates, and private channel PSKs stay offline / in private notes only.
 - **Grok Build CLI:** Deferred until website polish or heavier local coding tasks
 
 ## Open Decisions

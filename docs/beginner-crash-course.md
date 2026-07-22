@@ -11,7 +11,7 @@ Imagine walkie-talkies that are smart enough to pass messages for each other.
 
 - You type a text on your phone.
 - Your little radio (the “node”) sends it over **LoRa** (a long-range, low-power radio technology).
-- If your friend is too far or blocked by trees, other nodes in between automatically relay the message.
+- If the other person is too far or blocked by trees, other nodes in between automatically relay the message.
 - No cell towers, no Wi-Fi, no internet, no monthly bill, no license required.
 
 That’s a **mesh network**. Meshtastic is the open-source software that makes cheap LoRa boards do this extremely well.
@@ -30,7 +30,7 @@ That’s a **mesh network**. Meshtastic is the open-source software that makes c
 
 ---
 
-## 2. Why trees are the enemy (and how we beat them)
+## 2. Why trees reduce range (and how to improve it)
 
 Dense foliage (especially wet Florida leaves) absorbs 915 MHz signals.
 
@@ -39,15 +39,13 @@ Dense foliage (especially wet Florida leaves) absorbs 915 MHz signals.
 - Moderate woods / clearings: 1–2.5 km possible
 - Clear line-of-sight or over water/beach: several miles easily
 
-**Our strategy for wooded PCB lots:**
-1. **Elevate** every fixed node as high as practical
-2. Place relay nodes **away from the house** in clearings or higher ground
+**Strategies that work well in Bay County / PCB conditions:**
+1. **Elevate** fixed nodes as high as practical
+2. Prefer relay locations in clearings, higher ground, or at the edge of tree lines
 3. Use **better antennas** (5–8 dBi outdoor)
 4. Start with LongFast (or MediumFast) preset
-5. Add solar-powered “set and forget” relays
-6. Use the vehicle node as a mobile bridge
-
-Being able to place nodes away from home is a big advantage — use it.
+5. Add solar-powered “set and forget” relays for key spots
+6. Use vehicle nodes as mobile bridges
 
 ---
 
@@ -66,8 +64,8 @@ Being able to place nodes away from home is a big advantage — use it.
 | — | USB-C batteries / 18650 holders / power banks | Portable power | $20–40 |
 | — | Antenna adapters (u.FL ↔ SMA as needed) | | $5–15 |
 
-**Priority order:** Better antennas + elevation beat almost everything else in the woods.  
-Exact current buy links will be added once we lock the final cart.
+**Priority order:** Better antennas + elevation beat almost everything else in wooded areas.  
+Exact current buy links will be added once the final cart is locked.
 
 ---
 
@@ -82,10 +80,10 @@ Exact current buy links will be added once we lock the final cart.
    - Region: **US**
    - LoRa Preset: **LongFast** (starting point)
    - Device Role: **CLIENT**
-   - Node name: something clear like `PCB-Home`
+   - Node name: something clear like `PCB-Home` or `PCB-Relay1`
 7. Save, reboot, send a test message.
 
-Full step-by-step with screenshots/descriptions lives in the Notion log and will be expanded here.
+Full step-by-step details live in the private Notion log and will be expanded here over time.
 
 ---
 
@@ -97,17 +95,18 @@ Full step-by-step with screenshots/descriptions lives in the Notion log and will
 
 ---
 
-## 6. Placement Strategy (Wooded Lot)
+## 6. Placement Strategy for Wooded Coastal Areas
 
 ```
-[Your House] ----trees---- [Clearing / Higher spot] ---- [Next area / Beach direction]
-     |                              |
-  Home node                    Relay node (solar + good antenna, elevated)
-  (attic or high window)       ← Most important node you will build early
+[Indoor / Home node] ----trees---- [Clearing / Higher / Edge-of-woods relay] ---- [Next area / Beach]
+        |                                      |
+   Good starting point              Stronger coverage node
+   (window, attic + external        (solar + elevated + real antenna)
+    antenna if possible)
 ```
 
-Walk the property with a portable node first. Note where signal is usable.  
-Best first permanent relay: any spot with even partial sky view, as high as you can safely mount.
+Test coverage by walking key routes with a portable node.  
+Best early permanent relays: locations with partial sky view and as much height as is practical and safe.
 
 ---
 
@@ -126,11 +125,11 @@ Best first permanent relay: any spot with even partial sky view, as high as you 
 
 ---
 
-## Next Actions
+## Next Actions (project level)
 
 1. Finalize exact shopping cart within the $500 budget
 2. Order hardware
-3. Flash and name the first nodes together
-4. Document real-world range tests from the wooded lot
+3. Flash and configure the first nodes
+4. Document real-world range tests in the area
 
-*Questions? Open an issue or check the Notion living log.*
+*Questions? Open an issue on the repo.*

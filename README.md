@@ -9,22 +9,21 @@
 [![Frequency](https://img.shields.io/badge/Band-915%20MHz%20US-green)]()
 
 **Repo:** [github.com/treyvis-work/Meshtastic_PCB](https://github.com/treyvis-work/Meshtastic_PCB)  
-**Living docs:** [Notion Build Log](https://app.notion.com/p/3a40d37b17f581cab9bac1b37acbcd61)  
-**Operator:** Complete beginner building in public for portfolio + community
+**Living docs:** [Notion Build Log](https://app.notion.com/p/3a40d37b17f581cab9bac1b37acbcd61)
 
 ---
 
 ## Why this exists
 
 Panama City Beach and Bay County face real communication gaps:
-- Dense wooded neighborhoods that kill cell and LoRa range
+- Dense wooded neighborhoods that reduce cell and LoRa range
 - Hurricane season that can take down power and towers for days
 - Tourist beaches and parks where signal is unreliable
 - Desire for private, low-cost, infrastructure-free messaging and position sharing
 
 **Meshtastic** turns inexpensive LoRa radios into a multi-hop mesh network. Nodes automatically relay messages for each other. No license, no monthly fees, AES-256 encryption by default, works completely offline.
 
-This repo tracks the full build: hardware choices, placement strategy, configuration, website, and lessons learned — especially for **wooded coastal Florida** conditions.
+This repo tracks the build: hardware choices, placement strategies for coastal Florida conditions, configuration notes, website, and lessons learned.
 
 ---
 
@@ -33,26 +32,26 @@ This repo tracks the full build: hardware choices, placement strategy, configura
 | Phase | Focus | Status |
 |-------|--------|--------|
 | **1 – Personal MVP** | 3–5 nodes (home, vehicle, portable, first elevated/clearing relay) | 🟡 In progress |
-| **2 – Neighborhood** | Strategic solar/elevated relays covering key beaches & wooded pockets | ⚪ Planned |
+| **2 – Neighborhood** | Strategic solar/elevated relays covering key beaches & wooded areas | ⚪ Planned |
 | **3 – Community** | Public website, Discord, meetups, MQTT map, invite neighbors | ⚪ Planned |
 
 **Initial budget target:** ~$500 for Phase 1 hardware + antennas + first solar relay.
 
 ---
 
-## Special Challenge: Wooded Lot
+## Challenge: Wooded Coastal Terrain
 
-Primary operator lives in a **heavily wooded** residential area. Dense (especially wet) Florida canopy absorbs 915 MHz signals badly.
+Much of Bay County and the Panama City Beach area includes dense tree cover. Florida canopy (especially when wet) absorbs 915 MHz signals significantly.
 
-**Counter-strategy:**
-1. Elevate every fixed node as high as practical (attic, pole, tree)
-2. Place at least one strong relay **away from the house** in a clearing or higher ground
-3. Use real 5–8 dBi outdoor antennas (not the stock tiny ones)
+**Practical counter-strategies that work well here:**
+1. Elevate fixed nodes as high as practical (rooftops, poles, attics with external antennas)
+2. Place relay nodes in clearings, higher ground, or at the edge of tree lines when possible
+3. Use real 5–8 dBi outdoor antennas instead of the tiny stock ones
 4. Solar + battery for permanent relays so they stay online 24/7
-5. Vehicle node as a mobile bridge
-6. Test coverage by walking the property with a portable node first
+5. Vehicle nodes as mobile bridges
+6. Test real-world coverage by walking key routes with a portable node
 
-Realistic expectations with good antennas + elevation: 1–3+ km through moderate woods; much farther over water or clear paths.
+With good antennas and elevation, 1–3+ km through moderate woods is realistic; much farther over water or open paths.
 
 ---
 
@@ -80,7 +79,7 @@ Meshtastic_PCB/
 3. Flash firmware at [flasher.meshtastic.org](https://flasher.meshtastic.org) — set **Region = US**
 4. Install the Meshtastic app (iOS/Android), connect via Bluetooth
 5. Set role to **CLIENT**, give the node a clear name (e.g. `PCB-Home`, `PCB-Relay1`)
-6. Place it high or in a clearing and join the mesh
+6. Place it high or with a clear view when possible and join the mesh
 
 Exact shopping list and first-node walkthrough live in the crash course and Notion log.
 
@@ -115,7 +114,7 @@ This is a friendly, beginner-welcoming project.
 - Want to help with docs, website, solar node designs, or coverage mapping? PRs and ideas welcome.
 - Just watching? Star the repo and follow along.
 
-Private channel details and exact PSKs stay off the public repo (shared via Discord / Notion once the first nodes are live).
+Private channel details and exact PSKs stay off the public repo (shared via Discord / private channels once the first nodes are live).
 
 ---
 
@@ -136,5 +135,5 @@ Meshtastic® is a registered trademark of Meshtastic LLC. This project is not of
 
 ---
 
-**Built in public by a complete beginner who just wanted reliable comms when the power goes out.**  
+**Built in public for the Bay County / Panama City Beach community.**  
 *Last updated: July 22, 2026*
